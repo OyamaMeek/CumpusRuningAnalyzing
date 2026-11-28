@@ -1,0 +1,8 @@
+# 系统与样本
+.DS_Store
+Payload/
+*.ipa
+
+# 分析中间产物（体积大，可由脚本重新生成）
+.agent/re/*.tsv
+.agent/re/*.txt
